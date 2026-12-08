@@ -1,0 +1,50 @@
+baseURL = 'http://127.0.0.1:1313/'
+title = 'Webship test site'
+theme = 'ananke'
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 2
+
+[taxonomies]
+  tag = 'tags'
+  category = 'categories'
+
+[languages]
+  [languages.en]
+    label = 'English'
+    weight = 1
+    [languages.en.params]
+      description = 'The test site of the step pack.'
+    [[languages.en.menus.main]]
+      name = 'Posts'
+      pageRef = '/posts'
+      weight = 10
+    [[languages.en.menus.main]]
+      name = 'Tags'
+      pageRef = '/tags'
+      weight = 20
+    [[languages.en.menus.main]]
+      name = 'About'
+      pageRef = '/about'
+      weight = 30
+  [languages.fr]
+    label = 'Français'
+    weight = 2
+    [languages.fr.params]
+      description = 'Le site de test du paquet.'
+    [[languages.fr.menus.main]]
+      name = 'Articles'
+      pageRef = '/posts'
+      weight = 10
+    [[languages.fr.menus.main]]
+      name = 'À propos'
+      pageRef = '/about'
+      weight = 30
+
+[params]
+  # Ananke: no outside fonts, scripts or share buttons.
+  disable_share = true
+  show_reading_time = false
