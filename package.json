@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/hugo-steps",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Cucumber step definitions for sites made with Hugo, the static site generator, a pack for webship-js (Playwright and Cucumber): the main menu, sections and their lists with pagination, tags and categories, the feed, the sitemap and the robots file, languages and the language switcher, aliases, drafts and future pages kept out, shortcode output (figure, highlighted code) and the not-found page.",
   "main": "tests/step-definitions/hugo-helpers.js",
   "files": [
