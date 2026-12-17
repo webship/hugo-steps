@@ -4,6 +4,10 @@
 
 [![Test](https://github.com/webship/hugo-steps/actions/workflows/test.yml/badge.svg)](https://github.com/webship/hugo-steps/actions/workflows/test.yml)
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/hugo-steps) · [GitHub](https://github.com/webship/hugo-steps) · [Issues](https://github.com/webship/hugo-steps/issues) · [Changelog](https://github.com/webship/hugo-steps/blob/2.0.x/CHANGELOG.md) · [Docs](https://webship.co/docs/webship-js/2.0.x/hugo-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for testing sites made with Hugo, the static site generator, with
 [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD browser automation harness built on Playwright and
 Cucumber-js. The pack covers what a generated site gives its visitors and the crawlers that read it:
@@ -105,6 +109,20 @@ LAUNCH_URL=https://hugosite.ddev.site npx cucumber-js        # the Workspace's s
 npx cucumber-js tests/features/feeds.feature                 # one feature
 CUCUMBER_TAGS=@languages npx cucumber-js                     # one tag
 ```
+
+## Install
+
+```bash
+npm install --save-dev webship-js @webship-js/hugo-steps
+```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-hugo`](https://webship.co/docs/webship-workspace/1.0.x/plugins/hugo) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-hugo#install).
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Steps
 
